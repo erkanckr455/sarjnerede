@@ -1,0 +1,196 @@
+[
+  {
+    "istasyonNo": "ŞRJ/6386",
+    "istasyonAdi": "Folkart Vega",
+    "marka": "FORTIS ENERJİ",
+    "adres": "Halkapınar Mahallesi  No:166 Konak / İZMİR",
+    "soketler": [
+      {
+        "soketNo": "SKT/13926",
+        "tip": "AC",
+        "tur": "AC_TYPE2",
+        "guc": 22
+      },
+      {
+        "soketNo": "SKT/13927",
+        "tip": "AC",
+        "tur": "AC_TYPE2",
+        "guc": 22
+      }
+    ]
+  },
+  {
+    "istasyonNo": "ŞRJ/8225",
+    "istasyonAdi": "Folkart Time",
+    "marka": "FORTIS ENERJİ",
+    "adres": "Kazım Dirik Mahallesi Ankara Caddesi 10 Sokağı Bornova / İZMİR",
+    "soketler": [
+      {
+        "soketNo": "SKT/18828",
+        "tip": "AC",
+        "tur": "AC_TYPE2",
+        "guc": 22
+      }
+    ]
+  },
+  {
+    "istasyonNo": "ŞRJ/8226",
+    "istasyonAdi": "Folkart Incity",
+    "marka": "FORTIS ENERJİ",
+    "adres": "Kazım Dirik Mahallesi 296 Sokağı Bornova / İZMİR",
+    "soketler": [
+      {
+        "soketNo": "SKT/18829",
+        "tip": "AC",
+        "tur": "AC_TYPE2",
+        "guc": 22
+      }
+    ]
+  },
+  {
+    "istasyonNo": "ŞRJ/9398",
+    "istasyonAdi": "Doğankent 1",
+    "marka": "Electrise",
+    "adres": "Atatürk Mahallesi 5781 Sokağı  No:7 Seferihisar / İZMİR",
+    "soketler": [
+      {
+        "soketNo": "SKT/22104",
+        "tip": "AC",
+        "tur": "AC_TYPE2",
+        "guc": 3.4
+      }
+    ]
+  },
+  {
+    "istasyonNo": "ŞRJ/9461",
+    "istasyonAdi": "Adil K",
+    "marka": "Electrise",
+    "adres": "Atatürk Mahallesi 5780 Sokağı  No:1 Seferihisar / İZMİR",
+    "soketler": [
+      {
+        "soketNo": "SKT/22340",
+        "tip": "AC",
+        "tur": "AC_TYPE2",
+        "guc": 22
+      }
+    ]
+  },
+  {
+    "istasyonNo": "ŞRJ/9549",
+    "istasyonAdi": "Mavişehir Selçuk 2 Otoparkı",
+    "marka": "ADZE",
+    "adres": "Şemikler Mahallesi 2040/2. Sokağı  Selçuk Blokları 2 Karşıyaka / İZMİR",
+    "soketler": [
+      {
+        "soketNo": "SKT/22642",
+        "tip": "AC",
+        "tur": "AC_TYPE2",
+        "guc": 22
+      },
+      {
+        "soketNo": "SKT/22643",
+        "tip": "AC",
+        "tur": "AC_TYPE2",
+        "guc": 22
+      },
+      {
+        "soketNo": "SKT/22644",
+        "tip": "AC",
+        "tur": "AC_TYPE2",
+        "guc": 22
+      }
+    ]
+  },
+  {
+    "istasyonNo": "ŞRJ/9552",
+    "istasyonAdi": "Mavişehir Pamukkale 9 Otoparkı",
+    "marka": "ADZE",
+    "adres": "Şemikler Mahallesi 2040 Sokağı  Pamukkale Blokları 9 Karşıyaka / İZMİR",
+    "soketler": [
+      {
+        "soketNo": "SKT/22654",
+        "tip": "AC",
+        "tur": "AC_TYPE2",
+        "guc": 22
+      },
+      {
+        "soketNo": "SKT/22655",
+        "tip": "AC",
+        "tur": "AC_TYPE2",
+        "guc": 22
+      },
+      {
+        "soketNo": "SKT/22656",
+        "tip": "AC",
+        "tur": "AC_TYPE2",
+        "guc": 22
+      },
+      {
+        "soketNo": "SKT/22657",
+        "tip": "AC",
+        "tur": "AC_TYPE2",
+        "guc": 22
+      },
+      {
+        "soketNo": "SKT/22658",
+        "tip": "AC",
+        "tur": "AC_TYPE2",
+        "guc": 22
+      }
+    ]
+  },
+  {
+    "istasyonNo": "ŞRJ/9612",
+    "istasyonAdi": "Doğankent 2",
+    "marka": "Electrise",
+    "adres": "Atatürk Mahallesi 5781 Sokağı  No:7 Seferihisar / İZMİR",
+    "soketler": [
+      {
+        "soketNo": "SKT/22886",
+        "tip": "AC",
+        "tur": "AC_TYPE2",
+        "guc": 2.5
+      }
+    ]
+  },
+  {
+    "istasyonNo": "ŞRJ/9551",
+    "istasyonAdi": "Mavişehir Selçuk 7 Otoparkı",
+    "marka": "ADZE",
+    "adres": "Şemikler Mahallesi 2040/2. Sokağı  Selçuk Blokları No:7 Karşıyaka / İZMİR",
+    "soketler": [
+      {
+        "soketNo": "SKT/22651",
+        "tip": "AC",
+        "tur": "AC_TYPE2",
+        "guc": 22
+      },
+      {
+        "soketNo": "SKT/22652",
+        "tip": "AC",
+        "tur": "AC_TYPE2",
+        "guc": 22
+      },
+      {
+        "soketNo": "SKT/22653",
+        "tip": "AC",
+        "tur": "AC_TYPE2",
+        "guc": 22
+      }
+    ]
+  },
+  {
+    "istasyonNo": "ŞRJ/3541",
+    "istasyonAdi": "Eda Elektrik Şarj İstasyonu",
+    "marka": "TÜRKŞARJ",
+    "adres": "Nergiz Mahallesi 6001 Sokağı  No:2/A Karşıyaka / İZMİR",
+    "soketler": [
+      {
+        "soketNo": "SKT/9343",
+        "tip": "AC",
+        "tur": "AC_TYPE2",
+        "guc": 22
+      }
+    ]
+  }
+]
